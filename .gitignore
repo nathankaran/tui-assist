@@ -8,3 +8,7 @@ dist/
 # OS and logs
 .DS_Store
 *.log
+
+# Nix build outputs
+/result
+/result-*
