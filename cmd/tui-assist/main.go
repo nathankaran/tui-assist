@@ -7,11 +7,11 @@ import (
 
 	tea "github.com/charmbracelet/bubbletea"
 
-	"tui-assist/internal/ta"
-	"tui-assist/internal/ui"
+	"github.com/nathankaran/tui-assist/internal/ta"
+	"github.com/nathankaran/tui-assist/internal/ui"
 )
 
-const version = "0.1.0"
+var version = "0.1.0"
 
 func main() {
 	var (

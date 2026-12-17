@@ -1,0 +1,10 @@
+# Compiled binaries and release artifacts
+/tui-assist
+/tui-assist.exe
+dist/
+*.tar.gz
+*.zip
+
+# OS and logs
+.DS_Store
+*.log

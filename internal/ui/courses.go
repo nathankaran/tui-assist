@@ -8,7 +8,7 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
 
-	"tui-assist/internal/ta"
+	"github.com/nathankaran/tui-assist/internal/ta"
 )
 
 func (m Model) updateCourses(msg tea.Msg) (tea.Model, tea.Cmd) {

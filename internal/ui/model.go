@@ -11,7 +11,7 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
 
-	"tui-assist/internal/ta"
+	"github.com/nathankaran/tui-assist/internal/ta"
 )
 
 // ViewState tracks which of the three TUI screens is active.

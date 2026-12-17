@@ -1,4 +1,4 @@
-module tui-assist
+module github.com/nathankaran/tui-assist
 
 go 1.27.4
 

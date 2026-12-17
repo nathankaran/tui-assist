@@ -10,7 +10,7 @@ import (
 
 	tea "github.com/charmbracelet/bubbletea"
 
-	"tui-assist/internal/ta"
+	"github.com/nathankaran/tui-assist/internal/ta"
 )
 
 type fakeBackend struct {
